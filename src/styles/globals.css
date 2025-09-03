@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 :root {
-  --background: #171717;
+  --background: var(--color-gray-700);
   --foreground: #ffffff;
 }
 
@@ -165,6 +165,13 @@ body {
     font-family: var(--font-family-inter);
     font-size: var(--font-size-body-xs);
     line-height: var(--line-height-body-xs);
+    font-weight: var(--font-weight-body-xs);
+  }
+
+  .text-body-tag {
+    font-family: var(--font-family-inter);
+    font-size: var(--font-size-body-xs);
+    line-height: 100%;
     font-weight: var(--font-weight-body-xs);
   }
 
