@@ -1,3 +1,5 @@
+"use client";
+
 import { Facebook, Link, Linkedin, Slack } from "lucide-react";
 import { useCallback, useMemo } from "react";
 import { useClipboard } from "./use-clipboard";
